@@ -3,7 +3,7 @@ Responsible for showing information about the course on the world map. Always lo
 ## Properties
 
 ### CourseDifficulty
-Difficulty of the course. Is type `!str` and can be `None`, `Easy`, `Normal, `Hard`, `ExtraHard`. This field is not required.
+Difficulty of the course. Is type `!str` and can be `None`, `Easy`, `Normal`, `Hard`, `ExtraHard`. This field is not required.
 
 ### GlobalCourseId
 The course ID. Is type `!l` and is required.
